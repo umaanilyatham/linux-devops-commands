@@ -393,17 +393,5 @@ ssh user@ip
 
 ---
 
-# 🎯 Conclusion
 
-This file covers **essential Linux + DevOps commands** required for:
-
-* Interviews
-* Real-time projects
-* Daily DevOps tasks
-
----
-
-# ❤️ Author
-
-**Anil ❤️ Sushma**
 
